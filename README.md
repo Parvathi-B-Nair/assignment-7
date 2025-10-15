@@ -42,4 +42,3 @@ Open the project folder in your terminal.
 
 Run the Node.js server using node app.js.
 
-Open your browser and go to http://localhost:3000 to view your portfolio.
